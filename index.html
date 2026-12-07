@@ -1,16 +1,61 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SaltScan | Microplastic Detection and Removal in Salt</title>
 <meta name="description" content="SaltScan detects and removes microplastics from salt in a closed loop. RTU Computer Engineering capstone, 2026.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#020F17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233FE3D0'/%3E%3Cpath d='M9 16l7-7 7 7-7 7z' fill='none' stroke='%2301121b' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body data-site="public">
-<div class="navbar" id="navbar"><header class="nav"><a class="logo" href="index.html">Salt<b>Scan</b></a><nav><a class="on keep" href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="features.html">Features</a><a href="index.html#team">Team</a><a class="btn" href="dashboard.html">Open dashboard</a></nav></header></div>
+
+<div class="navbar" id="navbar"><header class="nav">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FE3D0"/><stop offset="1" stop-color="#3B7BFF"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg1)"/><path d="M9 16l7-7 7 7-7 7z" fill="none" stroke="#01121b" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="16" r="2" fill="#01121b"/></svg><span>Salt<b>Scan</b></span></a>
+<input type="checkbox" id="nav-toggle" class="nav-check" aria-hidden="true" tabindex="-1">
+<label for="nav-toggle" class="burger" aria-label="Toggle menu"><span></span></label>
+<nav><a class="on keep" href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="features.html">Features</a><a href="index.html#team">Team</a><a class="btn" href="dashboard.html">Open dashboard</a></nav>
+</header></div>
+
 <main>
 <section class="hero"><div class="wrap">
 <div><p class="kick">RTU Computer Engineering Capstone, 2026</p><h1>Know what's in your salt. <em>Remove what shouldn't be.</em></h1>
 <p class="lead">SaltScan dissolves a salt sample, images it, counts the microplastics automatically, and filters again until the batch passes.</p>
-<div class="cta"><a class="btn" href="dashboard.html">View dashboard</a><a class="btn o" href="how-it-works.html">How it works</a></div></div>
-<div class="stage" id="stage" aria-hidden="true"><div class="streak"></div><div class="orb" id="orb"></div><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div>
-<span class="dot" style="width:10px;height:10px;left:12%;top:20%"></span><span class="dot" style="width:7px;height:7px;left:85%;top:70%;animation-delay:-2s;background:var(--aq)"></span><span class="dot" style="width:12px;height:12px;left:70%;top:12%;animation-delay:-4s;background:var(--bl)"></span></div>
+<div class="cta"><a class="btn" href="dashboard.html">View dashboard</a><a class="btn o" href="how-it-works.html">How it works</a></div>
+<div class="proof"><span>Image-based counting</span><span>Closed-loop filtration</span><span>Batch compliance report</span></div></div>
+
+<div class="stage" id="stage" aria-hidden="true">
+<div class="ring"></div><div class="ring r2"></div>
+<div class="scope" id="orb">
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="sg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#0e4a5c"/><stop offset="1" stop-color="#03121b"/></radialGradient>
+<linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".38"/><stop offset="1" stop-color="#9fe8ff" stop-opacity=".07"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#sg)"/>
+<g fill="url(#cg)" stroke="#d8f6fb" stroke-opacity=".4" stroke-width="1.2">
+<rect x="60" y="70" width="70" height="64" rx="3" transform="rotate(-14 95 102)"/>
+<rect x="190" y="40" width="56" height="52" rx="3" transform="rotate(18 218 66)"/>
+<rect x="270" y="120" width="82" height="74" rx="3" transform="rotate(-8 311 157)"/>
+<rect x="110" y="170" width="90" height="80" rx="3" transform="rotate(10 155 210)"/>
+<rect x="230" y="235" width="66" height="60" rx="3" transform="rotate(-20 263 265)"/>
+<rect x="60" y="280" width="58" height="52" rx="3" transform="rotate(22 89 306)"/>
+<rect x="165" y="305" width="70" height="56" rx="3" transform="rotate(-6 200 333)"/>
+<rect x="320" y="250" width="44" height="42" rx="3" transform="rotate(14 342 271)"/>
+</g>
+<!-- microplastics -->
+<path d="M142 138q14-18 30-4t28-6" fill="none" stroke="#FFC46B" stroke-width="3" stroke-linecap="round"/>
+<rect class="bx" x="130" y="112" width="78" height="42" rx="3" stroke="#FFC46B"/><text x="130" y="106" fill="#FFC46B">FIBER</text>
+<polygon points="292,222 306,214 316,228 304,240 290,236" fill="#FF6B6B"/>
+<rect class="bx b2" x="283" y="207" width="42" height="42" rx="3" stroke="#FF6B6B"/><text x="283" y="201" fill="#FF6B6B">FRAGMENT</text>
+<polygon points="80,222 98,212 112,222 104,238 84,236" fill="#3FE3D0" fill-opacity=".85"/>
+<rect class="bx b3" x="73" y="205" width="46" height="40" rx="3" stroke="#3FE3D0"/><text x="73" y="199" fill="#3FE3D0">FILM</text>
+<circle cx="212" cy="292" r="7" fill="#3B7BFF"/>
+<rect class="bx b4" x="199" y="279" width="27" height="27" rx="3" stroke="#6f9bff"/><text x="199" y="274" fill="#6f9bff">PELLET</text>
+</svg>
+<div class="sweep"></div>
+</div>
+<div class="hud hd1"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></i><div><b>4 particles</b><small>detected in sample view</small></div></div>
+<div class="hud hd2"><i><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg></i><div><b>Pass 1 / 3</b><small>closed-loop filtration</small></div></div>
+<div class="hud hd3"><i><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></i><div><b>Report ready</b><small>after the batch passes</small></div></div>
+<span class="dot" style="width:9px;height:9px;left:6%;top:4%"></span><span class="dot" style="width:7px;height:7px;right:8%;bottom:10%;animation-delay:-2s;background:var(--aq)"></span>
+</div>
 </div></section>
 
 <section class="wrap rv-in"><div class="strip">
@@ -19,7 +64,17 @@
 <div class="card"><b>6</b><small>automated stages from sample to report</small></div>
 <div class="card"><b>1</b><small>compliance report for every batch</small></div></div></section>
 
-<section class="sec rv-in"><div class="wrap"><span class="eyebrow">Explore SaltScan</span><h2>Everything in its own place</h2><p class="sub">Learn the process, see what the system does, or jump straight into the batch data.</p>
+<section class="sec rv-in"><div class="wrap"><span class="eyebrow">The closed loop</span><h2>From sample to report in six steps</h2><p class="sub">Every batch goes through the same automated loop, so the result is repeatable and easy to check.</p>
+<ol class="flow">
+<li><i>01</i><h3>Dissolve</h3><p>The salt sample is dissolved in water.</p></li>
+<li><i>02</i><h3>Image</h3><p>The sample is captured by the camera.</p></li>
+<li><i>03</i><h3>Count</h3><p>Microplastics are counted automatically.</p></li>
+<li><i>04</i><h3>Filter</h3><p>The batch is filtered to remove what was found.</p></li>
+<li><i>05</i><h3>Re-check</h3><p>Imaged and counted again, up to 3 passes.</p></li>
+<li><i>06</i><h3>Report</h3><p>A compliance report is made for the batch.</p></li>
+</ol></div></section>
+
+<section class="sec rv-in" style="padding-top:0"><div class="wrap"><span class="eyebrow">Explore SaltScan</span><h2>Everything in its own place</h2><p class="sub">Learn the process, see what the system does, or jump straight into the batch data.</p>
 <div class="explore">
 <a class="card" href="how-it-works.html"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg></div><h3>How it works</h3><p>The closed loop from sample preparation to the final compliance report.</p><span class="go">See the process →</span></a>
 <a class="card" href="features.html"><div class="ico" style="background:linear-gradient(135deg,var(--go),var(--aq))"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div><h3>Features</h3><p>Image-based counting, closed-loop filtration, salt recovery and batch reports.</p><span class="go">Browse features →</span></a>
@@ -36,5 +91,7 @@
 <div class="person"><i>RS</i><span>Ryan Jhay O. Silvestre</span></div>
 <div class="person"><i>JT</i><span>Joshua U. Tacoycoy</span></div></div>
 <p class="sub">Capstone Adviser: Prof. Corazon Aspuria. Course Adviser: Dr. Belinda G. Bunag.</p></div></section></main>
+
 <footer><a href="how-it-works.html">How it works</a><a href="features.html">Features</a><a href="dashboard.html">Dashboard</a><br><br>College of Engineering, Rizal Technological University, Mandaluyong. November 2026.</footer>
+<script>document.querySelectorAll('.nav nav a').forEach(function(a){a.addEventListener('click',function(){var c=document.getElementById('nav-toggle');if(c)c.checked=false})})</script>
 <script src="app.js"></script></body></html>
