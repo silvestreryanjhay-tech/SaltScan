@@ -230,6 +230,17 @@ tbody tr[data-i]{cursor:pointer}tbody tr.sel td{background:rgba(63,227,208,.12)}
 .printonly{display:none}
 @media print{.printonly{display:block!important;margin-bottom:16px;color:#000}.printonly h2{font-size:1.4rem;margin-bottom:4px}.top .pill,.chips{display:none!important}}
 
+/* ===== HOME (hero only) + TEAM PAGE ===== */
+body[data-page=home]{display:flex;flex-direction:column}
+body[data-page=home] main{flex:1;display:flex}
+body[data-page=home] .hero{flex:1;min-height:0;width:100%}
+body[data-page=home] footer{margin-top:0}
+.side .logo svg{width:28px;height:28px}
+.adv{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:8px}
+.adv .card{padding:22px 24px}.adv small{display:block;color:var(--aq);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.adv b{font:700 1.1rem Sora,sans-serif}
+@media(max-width:560px){.adv{grid-template-columns:1fr}}
+
 /* ===== RESPONSIVE ===== */
 @media(max-width:1100px){
 .flow{grid-template-columns:repeat(3,1fr)}.flow::before{display:none}
