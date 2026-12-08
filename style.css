@@ -332,3 +332,7 @@ tbody tr[data-r]{cursor:pointer}
 .pipe div.done{color:var(--tx)}.pipe div.done::before{background:var(--gr)}
 @media(max-width:900px){.form.f5{grid-template-columns:1fr 1fr}.tools{width:100%}.tools .search{flex:1;width:auto}}
 @media(max-width:560px){.form.f5{grid-template-columns:1fr}.kpi svg.spark{display:none}.tact{width:100%}}
+
+/* empty states (no database yet) */
+.nodata{min-height:180px;display:grid;place-items:center;text-align:center;color:var(--mu);font-size:.88rem;line-height:1.5;border:1px dashed var(--line);border-radius:12px;padding:24px}
+.vp .nodata{border:0}
