@@ -231,19 +231,18 @@ tbody tr[data-i]{cursor:pointer}tbody tr.sel td{background:rgba(63,227,208,.12)}
 @media print{.printonly{display:block!important;margin-bottom:16px;color:#000}.printonly h2{font-size:1.4rem;margin-bottom:4px}.top .pill,.chips{display:none!important}}
 
 /* ===== HOME (hero only) + TEAM PAGE ===== */
-/* landing page: one screen only, no scrolling on desktop/tablet */
-body[data-page=home]{display:flex;flex-direction:column}
-body[data-page=home] footer{display:none}
-body[data-page=home] main{flex:1;display:flex;min-height:0}
-body[data-page=home] .hero{flex:1;min-height:0;width:100%;padding:16px 0}
+/* landing page (any page that has the .hero): one screen only, nothing below it */
+body:has(.hero){display:flex;flex-direction:column}
+body:has(.hero) footer,body:has(.hero) main>section:not(.hero){display:none!important}
+body:has(.hero) main{flex:1;display:flex;min-height:0}
+body:has(.hero) .hero{flex:1;min-height:0;width:100%;padding:16px 0}
 @media(min-width:901px){
-body[data-page=home]{height:100vh;height:100svh;overflow:hidden}
-body[data-page=home] h1{font-size:clamp(2.1rem,min(5.6vw,9vh),4.6rem)}
-body[data-page=home] .lead{margin:16px 0 22px;font-size:clamp(1rem,2.4vh,1.15rem)}
-body[data-page=home] .proof{margin-top:22px;padding-top:16px}
-body[data-page=home] .stage{max-width:min(540px,68vh)}
+html:has(.hero),body:has(.hero){height:100vh;height:100svh;overflow:hidden}
+body:has(.hero) h1{font-size:clamp(2.1rem,min(5.6vw,9vh),4.6rem)}
+body:has(.hero) .lead{margin:16px 0 22px;font-size:clamp(1rem,2.4vh,1.15rem)}
+body:has(.hero) .proof{margin-top:22px;padding-top:16px}
+body:has(.hero) .stage{max-width:min(540px,68vh)}
 }
-.side .logo svg{width:28px;height:28px}
 .adv{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:8px}
 .adv .card{padding:22px 24px}.adv small{display:block;color:var(--aq);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
 .adv b{font:700 1.1rem Sora,sans-serif}
